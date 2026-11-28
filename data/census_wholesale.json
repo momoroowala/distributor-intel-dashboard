@@ -2,7 +2,7 @@
   "source": "US Census Bureau - Monthly Wholesale Trade Survey",
   "url": "https://census.gov/wholesale/",
   "note": "NAICS-level detail. See freight_macro.json for aggregate wholesale data from FRED.",
-  "fetched_at": "2026-11-27T18:39:46.261569Z",
+  "fetched_at": "2026-11-28T17:20:06.776855Z",
   "categories": {
     "42": {
       "name": "Total Wholesale Trade",
