@@ -1,7 +1,7 @@
 {
   "source": "BLS - PPI, CES, QCEW",
   "url": "https://data.bls.gov/cew/",
-  "fetched_at": "2026-12-03T10:56:15.430596Z",
+  "fetched_at": "2026-12-04T17:41:03.156336Z",
   "ppi_wholesale": {
     "WPU00000000": {
       "name": "All commodities PPI",
@@ -2945,13 +2945,18 @@
         },
         {
           "period": "2026-09",
-          "value": 6077.9,
-          "net_change_12m": 26.1
+          "value": 6075.9,
+          "net_change_12m": 24.1
         },
         {
           "period": "2026-10",
-          "value": 6068.8,
-          "net_change_12m": 14.2
+          "value": 6066.4,
+          "net_change_12m": 11.8
+        },
+        {
+          "period": "2026-11",
+          "value": 6064.0,
+          "net_change_12m": 15.8
         }
       ]
     },
@@ -3240,13 +3245,18 @@
         },
         {
           "period": "2026-09",
-          "value": 40.0,
-          "net_change_12m": 0.92
+          "value": 39.98,
+          "net_change_12m": 0.9
         },
         {
           "period": "2026-10",
-          "value": 39.99,
-          "net_change_12m": 0.82
+          "value": 40.05,
+          "net_change_12m": 0.88
+        },
+        {
+          "period": "2026-11",
+          "value": 40.05,
+          "net_change_12m": 0.8
         }
       ]
     },
@@ -3535,13 +3545,18 @@
         },
         {
           "period": "2026-09",
-          "value": 33.25,
-          "net_change_12m": 0.61
+          "value": 33.24,
+          "net_change_12m": 0.6
         },
         {
           "period": "2026-10",
+          "value": 33.32,
+          "net_change_12m": 0.65
+        },
+        {
+          "period": "2026-11",
           "value": 33.29,
-          "net_change_12m": 0.62
+          "net_change_12m": 0.67
         }
       ]
     },
@@ -3830,13 +3845,18 @@
         },
         {
           "period": "2026-09",
-          "value": 1576.0,
-          "net_change_12m": 44.06
+          "value": 1579.21,
+          "net_change_12m": 47.27
         },
         {
           "period": "2026-10",
-          "value": 1579.61,
-          "net_change_12m": 44.15
+          "value": 1581.98,
+          "net_change_12m": 46.52
+        },
+        {
+          "period": "2026-11",
+          "value": 1581.98,
+          "net_change_12m": 43.38
         }
       ]
     }
