@@ -4,7 +4,7 @@
     "https://dataweb.usitc.gov",
     "https://api.census.gov/data/timeseries/intltrade/"
   ],
-  "fetched_at": "2026-12-09T23:51:57.577888Z",
+  "fetched_at": "2026-12-11T02:16:41.082203Z",
   "tariff_changes": [],
   "import_volumes": {
     "02": {
