@@ -1,7 +1,7 @@
 {
   "source": "BLS - PPI, CES, QCEW",
   "url": "https://data.bls.gov/cew/",
-  "fetched_at": "2026-12-14T00:27:23.238288Z",
+  "fetched_at": "2026-12-15T06:01:55.007494Z",
   "ppi_wholesale": {
     "WPU00000000": {
       "name": "All commodities PPI",
