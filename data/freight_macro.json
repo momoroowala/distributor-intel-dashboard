@@ -4,7 +4,7 @@
     "https://ops.fhwa.dot.gov/freight/freight_analysis/faf/",
     "https://api.stlouisfed.org/fred/"
   ],
-  "fetched_at": "2026-12-16T04:04:20.678301Z",
+  "fetched_at": "2026-12-16T19:16:10.045722Z",
   "freight_indicators": {
     "WPUFD4111": {
       "name": "PPI: Long-distance general freight trucking, truckload",
@@ -1406,7 +1406,7 @@
         },
         {
           "date": "2025-10-01",
-          "value": 701900.0
+          "value": 699522.0
         },
         {
           "date": "2025-11-01",
@@ -1450,12 +1450,16 @@
         },
         {
           "date": "2026-09-01",
-          "value": 840123.0
+          "value": 840115.0
+        },
+        {
+          "date": "2026-10-01",
+          "value": 849321.0
         }
       ],
       "latest": {
-        "date": "2026-09-01",
-        "value": 840123.0
+        "date": "2026-10-01",
+        "value": 849321.0
       }
     },
     "WHLSLRIMSA": {
@@ -1643,7 +1647,7 @@
         },
         {
           "date": "2025-10-01",
-          "value": 944088.0
+          "value": 943146.0
         },
         {
           "date": "2025-11-01",
@@ -1687,12 +1691,16 @@
         },
         {
           "date": "2026-09-01",
-          "value": 1013103.0
+          "value": 1014725.0
+        },
+        {
+          "date": "2026-10-01",
+          "value": 1024523.0
         }
       ],
       "latest": {
-        "date": "2026-09-01",
-        "value": 1013103.0
+        "date": "2026-10-01",
+        "value": 1024523.0
       }
     },
     "ISRATIO": {
@@ -1925,10 +1933,14 @@
         {
           "date": "2026-09-01",
           "value": 1.33
+        },
+        {
+          "date": "2026-10-01",
+          "value": 1.33
         }
       ],
       "latest": {
-        "date": "2026-09-01",
+        "date": "2026-10-01",
         "value": 1.33
       }
     },
@@ -2161,12 +2173,16 @@
         },
         {
           "date": "2026-09-01",
-          "value": 637194.0
+          "value": 637654.0
+        },
+        {
+          "date": "2026-10-01",
+          "value": 664718.0
         }
       ],
       "latest": {
-        "date": "2026-09-01",
-        "value": 637194.0
+        "date": "2026-10-01",
+        "value": 664718.0
       }
     },
     "DEXCHUS": {
