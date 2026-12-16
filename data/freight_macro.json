@@ -4,7 +4,7 @@
     "https://ops.fhwa.dot.gov/freight/freight_analysis/faf/",
     "https://api.stlouisfed.org/fred/"
   ],
-  "fetched_at": "2026-12-15T06:02:12.734888Z",
+  "fetched_at": "2026-12-16T04:04:20.678301Z",
   "freight_indicators": {
     "WPUFD4111": {
       "name": "PPI: Long-distance general freight trucking, truckload",
@@ -227,24 +227,28 @@
         },
         {
           "date": "2026-07-01",
-          "value": 283.628
+          "value": 283.604
         },
         {
           "date": "2026-08-01",
-          "value": 282.211
+          "value": 282.212
         },
         {
           "date": "2026-09-01",
-          "value": 283.638
+          "value": 283.942
         },
         {
           "date": "2026-10-01",
-          "value": 287.881
+          "value": 287.979
+        },
+        {
+          "date": "2026-11-01",
+          "value": 288.806
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": 287.881
+        "date": "2026-11-01",
+        "value": 288.806
       }
     },
     "WPUFD4112": {
@@ -468,24 +472,28 @@
         },
         {
           "date": "2026-07-01",
-          "value": 170.268
+          "value": 170.295
         },
         {
           "date": "2026-08-01",
-          "value": 168.665
+          "value": 168.681
         },
         {
           "date": "2026-09-01",
-          "value": 168.656
+          "value": 168.792
         },
         {
           "date": "2026-10-01",
-          "value": 168.752
+          "value": 168.612
+        },
+        {
+          "date": "2026-11-01",
+          "value": 167.309
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": 168.752
+        "date": "2026-11-01",
+        "value": 167.309
       }
     },
     "RAILFRTCARLOADSD11": {
@@ -946,24 +954,28 @@
         },
         {
           "date": "2026-07-01",
-          "value": 178.947
+          "value": 179.118
         },
         {
           "date": "2026-08-01",
-          "value": 181.677
+          "value": 181.589
         },
         {
           "date": "2026-09-01",
-          "value": 185.929
+          "value": 185.74
         },
         {
           "date": "2026-10-01",
-          "value": 190.911
+          "value": 189.148
+        },
+        {
+          "date": "2026-11-01",
+          "value": 189.23
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": 190.911
+        "date": "2026-11-01",
+        "value": 189.23
       }
     },
     "DFXARC1M027SBEA": {
@@ -3117,10 +3129,6 @@
       "name": "Regular gas price (weekly avg)",
       "data": [
         {
-          "date": "2025-10-20",
-          "value": 3.019
-        },
-        {
           "date": "2025-10-27",
           "value": 3.035
         },
@@ -3355,11 +3363,15 @@
         {
           "date": "2026-12-07",
           "value": 3.464
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3.393
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "value": 3.464
+        "date": "2026-12-14",
+        "value": 3.393
       }
     }
   },

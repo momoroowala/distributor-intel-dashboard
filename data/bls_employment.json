@@ -1,7 +1,7 @@
 {
   "source": "BLS - PPI, CES, QCEW",
   "url": "https://data.bls.gov/cew/",
-  "fetched_at": "2026-12-15T06:01:55.007494Z",
+  "fetched_at": "2026-12-16T04:04:14.275945Z",
   "ppi_wholesale": {
     "WPU00000000": {
       "name": "All commodities PPI",
@@ -278,23 +278,28 @@
         },
         {
           "period": "2026-07",
-          "value": 284.837,
+          "value": 284.903,
           "pct_change_12m": 8.6
         },
         {
           "period": "2026-08",
-          "value": 287.522,
-          "pct_change_12m": 9.7
+          "value": 287.689,
+          "pct_change_12m": 9.8
         },
         {
           "period": "2026-09",
-          "value": 294.473,
-          "pct_change_12m": 12.4
+          "value": 294.808,
+          "pct_change_12m": 12.5
         },
         {
           "period": "2026-10",
-          "value": 293.921,
-          "pct_change_12m": 12.8
+          "value": 295.362,
+          "pct_change_12m": 13.3
+        },
+        {
+          "period": "2026-11",
+          "value": 290.869,
+          "pct_change_12m": 11.1
         }
       ]
     },
@@ -583,13 +588,18 @@
         },
         {
           "period": "2026-09",
-          "value": 236.6,
-          "pct_change_12m": 1.5
+          "value": 238.133,
+          "pct_change_12m": 2.1
         },
         {
           "period": "2026-10",
-          "value": 239.504,
-          "pct_change_12m": 2.6
+          "value": 239.673,
+          "pct_change_12m": 2.7
+        },
+        {
+          "period": "2026-11",
+          "value": 234.243,
+          "pct_change_12m": 0.2
         }
       ]
     },
@@ -868,22 +878,27 @@
         },
         {
           "period": "2026-07",
-          "value": 278.303,
+          "value": 278.287,
           "pct_change_12m": 1.1
         },
         {
           "period": "2026-08",
-          "value": 276.754,
+          "value": 276.755,
           "pct_change_12m": -0.1
         },
         {
           "period": "2026-09",
-          "value": 277.218,
-          "pct_change_12m": -0.7
+          "value": 277.476,
+          "pct_change_12m": -0.6
         },
         {
           "period": "2026-10",
-          "value": 277.635,
+          "value": 277.515,
+          "pct_change_12m": 0.8
+        },
+        {
+          "period": "2026-11",
+          "value": 276.781,
           "pct_change_12m": 0.9
         }
       ]
@@ -1163,23 +1178,28 @@
         },
         {
           "period": "2026-07",
-          "value": 198.857,
-          "pct_change_12m": 5.5
+          "value": 199.384,
+          "pct_change_12m": 5.7
         },
         {
           "period": "2026-08",
-          "value": 200.057,
-          "pct_change_12m": 5.5
+          "value": 200.561,
+          "pct_change_12m": 5.7
         },
         {
           "period": "2026-09",
-          "value": 200.289,
-          "pct_change_12m": 5.0
+          "value": 200.752,
+          "pct_change_12m": 5.3
         },
         {
           "period": "2026-10",
-          "value": 200.413,
-          "pct_change_12m": 4.7
+          "value": 201.536,
+          "pct_change_12m": 5.3
+        },
+        {
+          "period": "2026-11",
+          "value": 202.886,
+          "pct_change_12m": 5.9
         }
       ]
     },
@@ -1458,23 +1478,28 @@
         },
         {
           "period": "2026-07",
-          "value": 371.868,
+          "value": 371.915,
           "pct_change_12m": 6.1
         },
         {
           "period": "2026-08",
-          "value": 371.669,
+          "value": 371.699,
           "pct_change_12m": 5.9
         },
         {
           "period": "2026-09",
-          "value": 373.104,
-          "pct_change_12m": 6.4
+          "value": 373.169,
+          "pct_change_12m": 6.5
         },
         {
           "period": "2026-10",
-          "value": 377.553,
+          "value": 377.782,
           "pct_change_12m": 8.2
+        },
+        {
+          "period": "2026-11",
+          "value": 378.956,
+          "pct_change_12m": 8.9
         }
       ]
     },
@@ -1753,23 +1778,28 @@
         },
         {
           "period": "2026-07",
-          "value": 270.125,
-          "pct_change_12m": 6.1
+          "value": 269.897,
+          "pct_change_12m": 6.0
         },
         {
           "period": "2026-08",
-          "value": 269.694,
-          "pct_change_12m": 5.7
+          "value": 269.777,
+          "pct_change_12m": 5.8
         },
         {
           "period": "2026-09",
-          "value": 269.618,
-          "pct_change_12m": 5.7
+          "value": 269.736,
+          "pct_change_12m": 5.8
         },
         {
           "period": "2026-10",
-          "value": 270.002,
+          "value": 269.971,
           "pct_change_12m": 5.8
+        },
+        {
+          "period": "2026-11",
+          "value": 271.072,
+          "pct_change_12m": 6.3
         }
       ]
     },
@@ -2048,23 +2078,28 @@
         },
         {
           "period": "2026-07",
-          "value": 315.999,
+          "value": 315.984,
           "pct_change_12m": 5.3
         },
         {
           "period": "2026-08",
-          "value": 314.894,
+          "value": 314.887,
           "pct_change_12m": 4.8
         },
         {
           "period": "2026-09",
-          "value": 315.512,
+          "value": 315.482,
           "pct_change_12m": 5.6
         },
         {
           "period": "2026-10",
-          "value": 314.824,
-          "pct_change_12m": 5.8
+          "value": 314.54,
+          "pct_change_12m": 5.7
+        },
+        {
+          "period": "2026-11",
+          "value": 312.323,
+          "pct_change_12m": 4.8
         }
       ]
     },
@@ -2343,23 +2378,28 @@
         },
         {
           "period": "2026-07",
-          "value": 357.532,
+          "value": 357.452,
           "pct_change_12m": 4.1
         },
         {
           "period": "2026-08",
-          "value": 359.486,
+          "value": 359.549,
           "pct_change_12m": 4.6
         },
         {
           "period": "2026-09",
-          "value": 362.174,
+          "value": 362.192,
           "pct_change_12m": 5.4
         },
         {
           "period": "2026-10",
-          "value": 365.028,
+          "value": 365.038,
           "pct_change_12m": 6.0
+        },
+        {
+          "period": "2026-11",
+          "value": 369.046,
+          "pct_change_12m": 7.4
         }
       ]
     },
@@ -2638,23 +2678,28 @@
         },
         {
           "period": "2026-07",
-          "value": 385.452,
+          "value": 385.479,
           "pct_change_12m": 16.4
         },
         {
           "period": "2026-08",
-          "value": 389.307,
+          "value": 389.275,
           "pct_change_12m": 16.9
         },
         {
           "period": "2026-09",
-          "value": 391.654,
+          "value": 391.513,
           "pct_change_12m": 17.7
         },
         {
           "period": "2026-10",
-          "value": 395.633,
-          "pct_change_12m": 17.1
+          "value": 395.212,
+          "pct_change_12m": 17.0
+        },
+        {
+          "period": "2026-11",
+          "value": 395.883,
+          "pct_change_12m": 15.5
         }
       ]
     }
