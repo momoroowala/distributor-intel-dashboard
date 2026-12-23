@@ -4,7 +4,7 @@
     "https://ops.fhwa.dot.gov/freight/freight_analysis/faf/",
     "https://api.stlouisfed.org/fred/"
   ],
-  "fetched_at": "2026-12-22T16:28:03.422455Z",
+  "fetched_at": "2026-12-23T16:15:38.468150Z",
   "freight_indicators": {
     "WPUFD4111": {
       "name": "PPI: Long-distance general freight trucking, truckload",
@@ -1199,24 +1199,28 @@
         },
         {
           "date": "2026-07-01",
-          "value": 1562.1
+          "value": 1562.7
         },
         {
           "date": "2026-08-01",
-          "value": 1572.1
+          "value": 1572.4
         },
         {
           "date": "2026-09-01",
-          "value": 1576.5
+          "value": 1578.1
         },
         {
           "date": "2026-10-01",
-          "value": 1578.2
+          "value": 1580.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1588.5
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": 1578.2
+        "date": "2026-11-01",
+        "value": 1588.5
       }
     }
   },
