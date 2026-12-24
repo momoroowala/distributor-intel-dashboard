@@ -4,7 +4,7 @@
     "https://ops.fhwa.dot.gov/freight/freight_analysis/faf/",
     "https://api.stlouisfed.org/fred/"
   ],
-  "fetched_at": "2026-12-23T16:15:38.468150Z",
+  "fetched_at": "2026-12-24T16:06:17.602820Z",
   "freight_indicators": {
     "WPUFD4111": {
       "name": "PPI: Long-distance general freight trucking, truckload",
@@ -2904,26 +2904,6 @@
       "name": "Crude oil WTI price",
       "data": [
         {
-          "date": "2026-09-23",
-          "value": 93.38
-        },
-        {
-          "date": "2026-09-24",
-          "value": 95.88
-        },
-        {
-          "date": "2026-09-25",
-          "value": 85.23
-        },
-        {
-          "date": "2026-09-28",
-          "value": 99.37
-        },
-        {
-          "date": "2026-09-29",
-          "value": 96.16
-        },
-        {
           "date": "2026-09-30",
           "value": 97.18
         },
@@ -3138,11 +3118,31 @@
         {
           "date": "2026-12-15",
           "value": 77.73
+        },
+        {
+          "date": "2026-12-16",
+          "value": 80.1
+        },
+        {
+          "date": "2026-12-17",
+          "value": 83.67
+        },
+        {
+          "date": "2026-12-18",
+          "value": 83.67
+        },
+        {
+          "date": "2026-12-21",
+          "value": 84.47
+        },
+        {
+          "date": "2026-12-22",
+          "value": 86.64
         }
       ],
       "latest": {
-        "date": "2026-12-15",
-        "value": 77.73
+        "date": "2026-12-22",
+        "value": 86.64
       }
     },
     "GASREGW": {
