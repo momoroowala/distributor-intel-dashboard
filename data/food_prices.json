@@ -4,7 +4,7 @@
     "https://ers.usda.gov/data-products/food-price-outlook",
     "https://api.bls.gov/publicAPI/v2/timeseries/data/"
   ],
-  "fetched_at": "2026-12-25T16:12:09.491862Z",
+  "fetched_at": "2026-12-26T15:30:00.047666Z",
   "bls_food_cpi": {
     "CUSR0000SAF": {
       "name": "Food at home",
