@@ -4,7 +4,7 @@
     "https://ops.fhwa.dot.gov/freight/freight_analysis/faf/",
     "https://api.stlouisfed.org/fred/"
   ],
-  "fetched_at": "2026-12-28T19:43:14.767924Z",
+  "fetched_at": "2026-12-29T17:02:32.225547Z",
   "freight_indicators": {
     "WPUFD4111": {
       "name": "PPI: Long-distance general freight trucking, truckload",
@@ -2193,22 +2193,6 @@
       "name": "China/US exchange rate",
       "data": [
         {
-          "date": "2026-09-28",
-          "value": 6.7103
-        },
-        {
-          "date": "2026-09-29",
-          "value": 6.703
-        },
-        {
-          "date": "2026-09-30",
-          "value": 6.7045
-        },
-        {
-          "date": "2026-10-01",
-          "value": 6.7038
-        },
-        {
           "date": "2026-10-02",
           "value": 6.7038
         },
@@ -2419,32 +2403,32 @@
         {
           "date": "2026-12-18",
           "value": 6.703
+        },
+        {
+          "date": "2026-12-21",
+          "value": 6.706
+        },
+        {
+          "date": "2026-12-22",
+          "value": 6.7065
+        },
+        {
+          "date": "2026-12-23",
+          "value": 6.704
+        },
+        {
+          "date": "2026-12-24",
+          "value": 6.6785
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": 6.703
+        "date": "2026-12-24",
+        "value": 6.6785
       }
     },
     "DEXMXUS": {
       "name": "Mexico/US exchange rate",
       "data": [
-        {
-          "date": "2026-09-28",
-          "value": 17.8439
-        },
-        {
-          "date": "2026-09-29",
-          "value": 18.0534
-        },
-        {
-          "date": "2026-09-30",
-          "value": 18.0609
-        },
-        {
-          "date": "2026-10-01",
-          "value": 18.4001
-        },
         {
           "date": "2026-10-02",
           "value": 18.192
@@ -2656,32 +2640,32 @@
         {
           "date": "2026-12-18",
           "value": 20.064
+        },
+        {
+          "date": "2026-12-21",
+          "value": 19.937
+        },
+        {
+          "date": "2026-12-22",
+          "value": 19.94
+        },
+        {
+          "date": "2026-12-23",
+          "value": 19.862
+        },
+        {
+          "date": "2026-12-24",
+          "value": 19.849
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": 20.064
+        "date": "2026-12-24",
+        "value": 19.849
       }
     },
     "DEXCAUS": {
       "name": "Canada/US exchange rate",
       "data": [
-        {
-          "date": "2026-09-28",
-          "value": 1.4169
-        },
-        {
-          "date": "2026-09-29",
-          "value": 1.4189
-        },
-        {
-          "date": "2026-09-30",
-          "value": 1.421
-        },
-        {
-          "date": "2026-10-01",
-          "value": 1.4253
-        },
         {
           "date": "2026-10-02",
           "value": 1.4253
@@ -2893,11 +2877,27 @@
         {
           "date": "2026-12-18",
           "value": 1.4418
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1.4391
+        },
+        {
+          "date": "2026-12-22",
+          "value": 1.4348
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1.4377
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1.4339
         }
       ],
       "latest": {
-        "date": "2026-12-18",
-        "value": 1.4418
+        "date": "2026-12-24",
+        "value": 1.4339
       }
     },
     "DCOILWTICO": {
@@ -3149,10 +3149,6 @@
       "name": "Regular gas price (weekly avg)",
       "data": [
         {
-          "date": "2025-11-03",
-          "value": 3.019
-        },
-        {
           "date": "2025-11-10",
           "value": 3.056
         },
@@ -3387,11 +3383,15 @@
         {
           "date": "2026-12-21",
           "value": 3.324
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3.318
         }
       ],
       "latest": {
-        "date": "2026-12-21",
-        "value": 3.324
+        "date": "2026-12-28",
+        "value": 3.318
       }
     }
   },
