@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-31T17:05:22.434751Z",
+  "last_update": "2027-01-01T17:04:15.831136Z",
   "results": {
     "census_wholesale": "OK",
     "food_prices": "OK",
@@ -9,12 +9,12 @@
     "freight_macro": "OK"
   },
   "data_files": [
-    "food_prices.json",
-    "freight_macro.json",
-    "_manifest.json",
     "trade_tariffs.json",
+    "census_wholesale.json",
+    "food_prices.json",
     "bls_employment.json",
     "county_business_patterns.json",
-    "census_wholesale.json"
+    "freight_macro.json",
+    "_manifest.json"
   ]
 }
